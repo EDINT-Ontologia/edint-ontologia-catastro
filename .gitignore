@@ -203,3 +203,6 @@ coverage/
 
 # Widoco
 widoco*
+
+# Protégé
+catalog-v001.xml
