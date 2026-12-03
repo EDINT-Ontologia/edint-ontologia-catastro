@@ -202,21 +202,6 @@ xsd:gYear rdf:type rdfs:Datatype .
 #    Object Properties
 #################################################################
 
-###  http://schema.org/address
-<http://schema.org/address> rdf:type owl:ObjectProperty ;
-                            rdfs:domain [ rdf:type owl:Class ;
-                                          owl:unionOf ( :CadastralParcel
-                                                        :CadastralProperty
-                                                      )
-                                        ] ;
-                            rdfs:range <http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal#DireccionPostal> ;
-                            rdfs:comment "Relación que vincula un inmueble o parcela catastral con su dirección postal. A través de esta relación, se puede obtener información de ubicación (municipio, provincia, código postal) de la DirecciónPostal enlazada."@es ,
-                                         "Relationship linking a cadastral property or parcel to its postal address. Through this relationship, location information (municipality, province, postal code) can be obtained from the linked DireccionPostal."@en ;
-                            rdfs:isDefinedBy <http://schema.org> ;
-                            rdfs:label "address"@en ,
-                                       "dirección"@es .
-
-
 ###  http://www.opengis.net/ont/geosparql#hasGeometry
 <http://www.opengis.net/ont/geosparql#hasGeometry> rdf:type owl:ObjectProperty .
 
@@ -385,6 +370,21 @@ xsd:gYear rdf:type rdfs:Datatype .
                            "Relationship indicating that a renovation event applies to a specific construction."@en ;
               rdfs:label "reforma de"@es ,
                          "renovation of"@en .
+
+
+###  https://schema.org/address
+<https://schema.org/address> rdf:type owl:ObjectProperty ;
+                             rdfs:domain [ rdf:type owl:Class ;
+                                           owl:unionOf ( :CadastralParcel
+                                                         :CadastralProperty
+                                                       )
+                                         ] ;
+                             rdfs:range <http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal#DireccionPostal> ;
+                             rdfs:comment "Relación que vincula un inmueble o parcela catastral con su dirección postal. A través de esta relación, se puede obtener información de ubicación (municipio, provincia, código postal) de la DirecciónPostal enlazada."@es ,
+                                          "Relationship linking a cadastral property or parcel to its postal address. Through this relationship, location information (municipality, province, postal code) can be obtained from the linked DireccionPostal."@en ;
+                             rdfs:isDefinedBy <https://schema.org> ;
+                             rdfs:label "address"@en ,
+                                        "dirección"@es .
 
 
 #################################################################

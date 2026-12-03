@@ -52,7 +52,7 @@
 
 # --- Address using the postal address vocabulary (esdir) ---
 
-@prefix schema: <http://schema.org/> .
+@prefix schema: <https://schema.org/> .
 @prefix esdir: <http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal#> .
 @prefix locn: <http://www.w3.org/ns/locn#> .
 

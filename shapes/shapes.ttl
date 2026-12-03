@@ -514,12 +514,12 @@
         "address"@en,
         "Relación que vincula un inmueble o parcela catastral con su dirección postal. A través de esta relación, se puede obtener información de ubicación (municipio, provincia, código postal) de la DirecciónPostal enlazada."@es,
         "dirección"@es ;
-    rdfs:isDefinedBy <http://schema.org> ;
+    rdfs:isDefinedBy <https://schema.org> ;
     sh:class <http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal#DireccionPostal> ;
     sh:description "Relationship linking a cadastral property or parcel to its postal address. Through this relationship, location information (municipality, province, postal code) can be obtained from the linked DireccionPostal."@en,
         "Relación que vincula un inmueble o parcela catastral con su dirección postal. A través de esta relación, se puede obtener información de ubicación (municipio, provincia, código postal) de la DirecciónPostal enlazada."@es ;
     sh:name "address"@en,
         "dirección"@es ;
     sh:nodeKind sh:BlankNodeOrIRI ;
-    sh:path <http://schema.org/address> .
+    sh:path <https://schema.org/address> .
 
